@@ -39,6 +39,7 @@
 ## 📰 News
 
 - **2026-10-01:** The KaliBench paper is available on [arXiv](https://arxiv.org/abs/2610.02206).
+- **2026-09-30:** The [RedSage-K models](#released-models) and the [KaliBench dataset](https://huggingface.co/datasets/RISys-Lab/KaliBench) are on Hugging Face.
 
 <a id="overview"></a>
 
