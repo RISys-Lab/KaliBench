@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <img src="assets/logo-light.png" alt="KaliBench" width="150">
-</picture>
+<img src="assets/logo-card.png" alt="KaliBench" width="165">
 
 <h1>KaliBench</h1>
 
