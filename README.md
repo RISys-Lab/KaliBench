@@ -11,6 +11,7 @@
   <a href="https://arxiv.org/abs/2610.02206"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper: arXiv"></a>
   <a href="https://risys-lab.github.io/KaliBench/"><img src="https://img.shields.io/badge/Project-Page-2E8B57?style=flat-square&logo=googlechrome&logoColor=white" alt="Project: Page"></a>
   <a href="https://huggingface.co/collections/RISys-Lab/kalibench-datasets-and-models"><img src="https://img.shields.io/badge/Datasets%20%26%20Models-Hugging%20Face-E08A00?style=flat-square&logo=huggingface&logoColor=white" alt="Datasets &amp; Models: Hugging Face"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-6E7781?style=flat-square" alt="License: Apache 2.0"></a>
 </p>
 
 <p>Pengfei Li<sup>1,*</sup>, Naufal Suryanto<sup>1,*</sup>, Sicheng Zhang<sup>1</sup>, Muzammal Naseer<sup>1,2</sup></p>
@@ -25,7 +26,8 @@
   <a href="#-getting-started">Getting&nbsp;Started</a> &nbsp;•&nbsp;
   <a href="#-training">Training</a> &nbsp;•&nbsp;
   <a href="#-evaluation">Evaluation</a> &nbsp;•&nbsp;
-  <a href="#-citation">Citation</a>
+  <a href="#-citation">Citation</a> &nbsp;•&nbsp;
+  <a href="#-license">License</a>
 </p>
 
 </div>
@@ -133,6 +135,10 @@ If you use KaliBench in your research, please cite:
   url={https://github.com/RISys-Lab/KaliBench}
 }
 ```
+
+## 📜 License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE). The tool documentation quoted in the dataset and the bundled fonts remain under their original licenses. Datasets and model weights hosted on Hugging Face are covered by the terms on their own pages.
 
 ---
 
