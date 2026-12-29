@@ -193,7 +193,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
 	parser.add_argument("--skip-scoring", action="store_true", help="Skip model_score and dim_score steps.")
 	parser.add_argument("--run-dim-score", action="store_true", help="Run dim_score.py after model_score.py.")
 	parser.add_argument("--dim-use-hf", action="store_true")
-	parser.add_argument("--dim-hf-dataset", default="anonymous62567/kali-tools")
+	parser.add_argument("--dim-hf-dataset", default="RISys-Lab/kali-tools-docs")
 	parser.add_argument("--dim-labels-file", default=None)
 	parser.add_argument("--dim-no-tqdm", action="store_true")
 	parser.add_argument("--wandb", action="store_true", help="Enable Weights & Biases logging for config and summary.")
