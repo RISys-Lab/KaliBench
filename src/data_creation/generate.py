@@ -39,7 +39,7 @@ except ImportError:  # Support direct execution: python src/data_creation/genera
 
 DASHSCOPE_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
 DEFAULT_MODEL = "qwen3-max"
-DEFAULT_SOURCE_DATASET = "anonymous62567/kali-tools"
+DEFAULT_SOURCE_DATASET = "RISys-Lab/kali-tools-docs"
 
 PROMPT_RE = re.compile(r"^root@kali:[^\n]*#\s", re.MULTILINE)
 SUBTOOL_RE = re.compile(r"^root@kali:[^\n]*#\s*([^\s;&|]+)", re.MULTILINE)
@@ -135,7 +135,7 @@ def split_into_subtools(text: str) -> list[tuple[str, str]]:
 
 
 def iter_source_rows(args: argparse.Namespace) -> Iterator[dict[str, Any]]:
-    """Read source manuscripts locally or from the anonymous HF dataset."""
+    """Read source manuscripts locally or from the HF dataset."""
     if args.source_jsonl is not None:
         yield from iter_jsonl(args.source_jsonl)
         return
