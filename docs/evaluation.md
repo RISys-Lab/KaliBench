@@ -124,7 +124,7 @@ python src/model_score.py \
 
 ### Dimension-level scores
 
-Dimension-level scoring uses the tool-to-title mapping in the released usage file and the anonymous Hugging Face metadata for the 23 metapackage labels. This lookup requires network access unless the metadata is already cached:
+Dimension-level scoring uses the tool-to-title mapping in the released usage file and the Hugging Face metadata for the 23 metapackage labels. This lookup requires network access unless the metadata is already cached:
 
 ```bash
 python Scoring/dim_score.py \
@@ -132,13 +132,13 @@ python Scoring/dim_score.py \
   --output-folder "$PWD/outputs/evaluate/kalibench_grpo/hinted/dim_scores" \
   --subtools "$PWD/KaliBench_data/Kali_Tool_Subtools_UsageCode.jsonl" \
   --use-hf \
-  --hf-dataset "anonymous62567/kali-tools"
+  --hf-dataset "RISys-Lab/kali-tools-docs"
 ```
 
 The same step can be appended to end-to-end evaluation with:
 
 ```text
---run-dim-score --dim-use-hf --dim-hf-dataset anonymous62567/kali-tools
+--run-dim-score --dim-use-hf --dim-hf-dataset RISys-Lab/kali-tools-docs
 ```
 
 ### Paper-style result tables

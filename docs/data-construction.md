@@ -32,7 +32,7 @@ Run document extraction, request preparation, generation, and response flattenin
 ```bash
 python src/data_creation/generate.py \
   --stage all \
-  --source-dataset "anonymous62567/kali-tools" \
+  --source-dataset "RISys-Lab/kali-tools-docs" \
   --source-split train \
   --out-dir "$PWD/outputs/data_creation/generation" \
   --model qwen3-max \
